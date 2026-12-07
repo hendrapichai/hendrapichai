@@ -9,7 +9,7 @@
 
 # `> HELLO, WORLD_`
 
-### HENDRA PICHai
+### Hendra Pichai
 **Full-stack & Android Developer**
 
 `Building • Creating • Innovating`
